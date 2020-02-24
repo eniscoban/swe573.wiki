@@ -4,7 +4,6 @@ It is a crowdsourcing application which aims to develop a nutritional assistant 
 
 ## Functional Requirements:
 
-### Functional Requirements
 1. System shall be able to allow new users to signup and existing users to login.
 2. System shall be able to let users to create new FP profiles.
 3. System shall be able to let FP to publish daily and monthly menus.
