@@ -1,0 +1,40 @@
+# We Are What We Eat
+
+It is a crowdsourcing application which aims to develop a nutritional assistant in which consumer users (CU) can get information, food providers (FP) serve their recipes and improve awareness about healthy nutrition.  
+
+## Functional Requirements:
+
+### Functional Requirements
+1. System shall be able to allow new users to signup and existing users to login.
+2. System shall be able to let users to create new FP profiles.
+3. System shall be able to let FP to publish daily and monthly menus.
+4. System shall be able to let FP to add gps location and contact data to their FP profiles.
+
+5. System shall be able to let CU to follow both CU and FP profiles.
+6. System shall be able to let CU to rate FP profiles.
+7. System shall be able to let CU to add review to FP profiles.
+
+8. System shall be able to let CU to like recipes.
+9. System shall be able to let CU to like menus which are published by FP.
+
+10. System shall be able to let CU to comment recipes.
+11. System shall be able to let CU to comment menus which are published by FP.
+
+12. System shall be able to let CU to create their own recipes.
+
+13. System shall be able to let CU to define food preferences such as allergies, dietary restrictions.
+14. System shall be able to alert user when any allergie or restriction detected.
+15. System shall have a recommendation system for CU to discover new recipes and menus.
+16. System shall be able to provide a feed page (as home) to users for recipes which posted by the users they followed.
+17. System shall be able to provide a detailed search page to find recipes, menus, FP and CU.
+18. System shall be able to provide a notification page to inform user when any comment added, liked  or followed.
+19. System shall be able to provide a map page to show nearby FP.
+
+20. System shall be able to define different user privileges such as admin and editor.
+21. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
+22. System shall be able to let editors to add/edit/delete nutritional values, translations.
+23. System shall be able to provide both English and Turkish language support.
+
+
+### Non-Functional Requirements
+* System shall be able to allow user login:
