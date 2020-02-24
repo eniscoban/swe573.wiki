@@ -35,5 +35,5 @@ It is a crowdsourcing application which aims to develop a nutritional assistant 
 23. System shall be able to provide both English and Turkish language support.
 
 
-### Non-Functional Requirements
+## Non-Functional Requirements
 * System shall be able to allow user login:
