@@ -1,6 +1,10 @@
 # We Are What We Eat
-
-It is a crowdsourcing application which aims to develop a nutritional assistant in which consumer users (CU) can get information, food providers (FP) serve their recipes and improve awareness about healthy nutrition.  
+# Purpose
+The purpose of this document is to build an nutritional assistant in which users can share and reach information about recipes.
+# Intended Audience
+This project is a prototype for a social recipe sharing network and has been implemented under the guidance of college professors. This project aims to be useful for the people who care what they eat and food providers who care what they serve.
+# Project Scope
+The purpose of this community tool is to increase awareness about healthy nutrition, gather people who has common interests and concerns, create a reachable database for healthy food and become a promotion center for food providers by providing them a platform which menus can be shared. 
 
 ## Functional Requirements:
 
