@@ -26,7 +26,7 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 9. System shall be able to allow defining different user privileges such as admin and editor.
 10. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
 11. System shall be able to let editors to add/edit/delete nutritional values, translations.
-12. System shall be able to provide an public API about nutritional values which response a JSON output. Output must obey W3C Activity Streams 2.0 standards.
+12. System shall be able to provide an public API about nutritional values which response a JSON output. Output must respect W3C Activity Streams 2.0 standards.
 
 ### User Functions
 13. Users shall be able to publish their own recipes.
