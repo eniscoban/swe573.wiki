@@ -4,7 +4,7 @@
 **Name** : Daniel Rodriguez<br>
 **Age / Gender** : 37 M <br>
 **Location** : Barcelona / Spain <br>
-**Education** : High School <br>
+**Education** : - <br>
 **Profession** : Restaurant Manager<br>
 **Case History** : He is a member of ENBS for just 1 months. He uses ENBS for business purpose. He created a food provider page 1 week ago and believes that he can find royal customers with this website. He want to increase his provider page rate and get positive reviews. He has 10 reposts, 25 followers, 362 following, 1 favorite food providers, 1 food provider page.
 
@@ -27,6 +27,7 @@
 **Name** : Jakup Kowalski<br>
 **Age / Gender** : 27 M <br>
 **Location** : Warsaw / Poland<br>
+**Education** : - <br>
 **Profession** : Flight Attendent<br>
 **Nutritional Habits** : Due to his ambicious to gym, he prefers high-protein foods. He is obsessed with what he eats so he takes notes and collects recipes from different cities, different restaurants.<br>
 **Case History** : He is a member of ENBS for 2 years, from the early ages of application. It is important how he looks so he know a lot about sport and healthy nutrition. He travels much because of his job and likes to try different restaurants in the city. Generally he prefers red meat but in a seaside city such as Barcelona, he may try sea food.
