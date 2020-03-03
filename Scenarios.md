@@ -1,6 +1,39 @@
 ## Case 1
 
 ### Persona Details
+**Name** : Daniel Rodriguez<br>
+**Age / Gender** : 37 M <br>
+**Location** : Barcelona / Spain <br>
+**Education** : High School <br>
+**Case History** : He is a member of ENBS for just 1 months. He uses ENBS for business purpose. He created a food provider page 1 week ago and believes that he can find royal customers with this website. He want to increase his provider page rate and get positive reviews. He has 10 reposts, 25 followers, 362 following, 1 favorite food providers, 1 food provider page.
+
+### Steps
+1. He logins his account on ENBS in the afternoon. 
+2. He clicks "Discover" tab and searches "barcelona" as what he does everyday. 
+3. Search results are displayed and he click "fallow" button without any elimination. He noticed that %40 of followings follows back.
+4. After following session, he clicked his profile page. 
+5. By clicking "Food Provider" tab, he displayed his provider page which is created 1 week ago.
+6. He checked if tonight's menu is correct or not. 
+7. He had a promotion idea. Offering discount for ENBS may be useful.
+8. He tries to find a way to make an announcement but he understands that food provides can only publish recipes and menus.
+9. So he decides to add a note to his menu about discount for tonight's dishes.  
+10. After adding the note he returns his homepage. 
+11. He finds his provider page by searching. Likes and reposts the menu. So that, his followers can see it. 
+ 
+## Case 2
+
+### Persona Details
+**Name** : Jennifer Marino <br>
+**Age / Gender** : 22 F <br>
+**Location** : Barcelona / Spain <br>
+**Education** : School of Architecture - 3 grade <br>
+**Nutritional Habits** : After she discovers her allergy to eggs in childhood, she avoid consuming even milk and red meat over time. Now she likes to have sea food and tasting different dishes has become some kind of hobby for her. <br>
+**Case History** : She is a member of ENBS for 6 months. Even though platform has no mobile app, she insist using it to discover new food she may like. She has 32 posts/reposts, 180 followers, 47 following, 7 favorite food providers. 
+
+
+## Case 3
+
+### Persona Details
 **Name** : Jennifer Marino <br>
 **Age / Gender** : 22 F <br>
 **Location** : Barcelona / Spain <br>
