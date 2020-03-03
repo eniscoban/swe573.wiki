@@ -35,7 +35,7 @@
 1. He logins his account. He wants to publish the last recipe he tried in Amsterdam before he forgets. 
 2. He clicks "post" button and fills out the form carefully.
 3. He enters correctly the name of the recipe "Gehaktballen"
-4. He enters the ingredients. 
+4. He enters the ingredients one by one. 
  * 500 grams (18 oz) ground meat, half-and-half
  * 2 shallots or one small onion
  * 1 egg, beaten
