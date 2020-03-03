@@ -6,7 +6,7 @@
 **Location** : Barcelona / Spain <br>
 **Education** : - <br>
 **Profession** : Restaurant Manager<br>
-**Case History** : He is a member of ENBS for just 1 months. He uses ENBS for business purpose. He created a food provider page 1 week ago and believes that he can find royal customers with this website. He want to increase his provider page rate and get positive reviews. He has 10 reposts, 25 followers, 362 following, 1 favorite food providers, 1 food provider page.
+**Case History** : He is a member of ENBS for just 1 months. He uses ENBS for business purpose. He created a food provider page 1 week ago and believes that he can find royal customers with this website. He want to increase rating of his page and get positive reviews. He has 10 reposts, 25 followers, 362 following, 1 favorite food providers, 1 food provider page.
 
 ### Steps
 1. He logins his account on ENBS in the afternoon. 
