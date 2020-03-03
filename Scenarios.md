@@ -11,7 +11,7 @@
 ### Steps
 1. He logins his account on ENBS in the afternoon. 
 2. He clicks "Discover" tab and searches "barcelona" as what he does everyday. 
-3. Search results are displayed and he click "fallow" button without any elimination. He noticed that %40 of followings follows back.
+3. Search results are displayed and he click "follow" button without any elimination. He noticed that %40 of followings follows back.
 4. After following session, he clicked his profile page. 
 5. By clicking "Food Provider" tab, he displayed his provider page which is created 1 week ago.
 6. He checked if tonight's menu is correct or not. 
