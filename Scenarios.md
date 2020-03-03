@@ -51,7 +51,7 @@
  * 100ml (3.4 fl oz) beef bouillon
 5. He enters the description and how to cook section by the help of his notes which he has gotten from the chef.
 6. He choose his favorite tag "#BeafAfterGym" and post it. 
-7. After posting it, he checked the calculated calorie. 
+7. After posting it, he checked the calculated calorie and micronutrients. 
 7. Then he checks the comments of his last post. Someone added a comment "Where can I eat this?".
 8. He realizes that he didn't add any location/food provider to his last recipe. He clicks the edit button of the post and adds the restaurant.
 9. Then he searches "barcelona best new fish restaurant" at the search page.
