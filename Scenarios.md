@@ -58,7 +58,7 @@
 11. He thinks that he can try a new dish and maybe meet some people.
 12. He goes to restaurant but it is hard to pronounce the dish name. So he decide to show the menu from ENBS page.
 13. He likes the food but not that interesting to get recipe from chef. 
-14. But he meets 2 architect students who are also the member of ENBS.
+14. But he meets 2 architect students who are sitting at next table and also the member of ENBS.
 
 
 
