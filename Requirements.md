@@ -14,42 +14,88 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 * **Tag**: It includes just a name. It may be added to recipes and menus. e.g.: "#BetterAfterGYM", "#glutenFree", "#VeganFriendly"
 
 ## Functional Requirements:
-### System Functions
+
+
+### Membership
 1. System shall be able to allow new users to signup and existing users to login.
-2. System shall be able to provide a personal profile page (url) to users.
-3. System shall provide a personal feed page (as home) that composed of followed user's recipes and food provider's menus to its users.
-4. System shall be able to provide a detailed search page to find recipes, menus, food providers and users.
-5. System shall be able to provide a notification page to inform user when any comment added, liked or followed by another user.
-6. System may provide a map page to show nearby food providers.???
-7. System shall have a recommendation system for users to discover new recipes and menus.
-8. System shall be able to alert user when any allergie or restriction detected.
-9. System shall be able to allow defining different user privileges such as admin and editor.
-10. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
-11. System shall be able to let editors to add/edit/delete nutritional values, translations.
-12. System shall be able to provide an public API about nutritional values which response a JSON output. Output must respect W3C Activity Streams 2.0 standards.
+2. A unique email address should be mandatory for signing up.
+3. Minimum 8-character password should be mandatory for signing up.
+4. System shall be able to have a module to reset forgotten passwords.
+5. System should send an email to new users when successfull signing up comes true.
 
-### User Functions
-13. Users shall be able to publish their own recipes.
-14. Users shall be able to add tags to their recipes while publishing.
-15. Users shall be able to add photos to their recipes.???
-16. Users shall be able to create new food provider page.
-17. Users shall be able to follow both other users and food provider pages.
-18. Users shall be able rate food provider pages with 0/5 stars.
-19. Users shall be able to like recipes and menus.
-20. Users shall be able to comment recipes and menus.
-21. Users shall be able to add review to food provider profiles.
-22. Users shall be able define food preferences such as allergies, dietary restrictions.
+### Home Page
+1. System shall provide a personal feed page as home.
+2. Home page consists of followed user's recipes, followed food provider's menus.
+3. System should display 10 posts per pages.
+4. Next posts should be loaded automatically when user scrolls to the end of the page. 
+
+### Search Page
+1. System shall be able to provide a detailed search page to find recipes, menus, food providers and users.
+2. An auto-suggestion should be provided when user types the text they will search.
+3. Search results should be reciept titles, food provider names, user names.
+4. Search results should be limited to max 20 to response fast.
+5. System shall be able to list popular recipes if no results found with a "No result found!" warning. 
 
 
-### Food Provider Functions
+###Recipes
+1. Recipes should have an owner (user).
+2. Menu name and provider name should be listed if recipe is posted in a provider page.
+3. Recipes should have a name which will be added by user.
+4. Recipes should have description about how to cook which will be added by user.
+5. Recipes should have ingredients which will be added by user.
+6. Recipes may have tags which will be added by user.
+7. System shall be able to display nutrients for each ingredients.
+8. System shall be able to display total calories.
+9. Recipes should have like module with a total liked count.
+10. Users should be listed if like count clicked.
+11. Recipes should have added time.
+12. Users should be able to add comments to recipes.
+13. System shall be able to allow users to use smileys in their posts.
+14. System shall be able to alert user when any allergie or restriction detected.
+15. Recipes should be edited by owners.
+
+### Users
+1. System shall be able to provide a personal profile page (url) to users.
+2. Users shall be able to publish their own recipes.
+3. Users shall be able to add tags to their recipes while publishing.
+4. Users shall be able to create new food provider page.
+5. Users shall be able to follow both other users and food provider pages.
+6. Users shall be able rate food provider pages with 0/5 stars.
+7. Users shall be able to like recipes and menus.
+8. Users shall be able to comment recipes and menus.
+9. Users shall be able to add review to food provider profiles.
+10. Users shall be able define food preferences such as allergies, dietary restrictions.
+
+### Food Providers
 23. Food providers shall be able to create recipes and add them to menus.
-24. Food providers shall be able to add photos to their recipes.???
 25. Food providers shall be able to add tags to their recipes and menus.
-26. Food providers shall have a calendar to show their menus.???
+26. Food providers shall have a calendar to show their menus.
 27. Food providers shall be able to add menus to their calendars.
 28. Food providers shall be able to add gps location data and contact information to their pages.
 
+### Settings
+1. Users should be able to edit their profile names, passwords, avatars.
+2. Users should display blocked users.
+3. Users should close their accounts.
+4. Users should be set their account into private account which can be seen by only friends (mutual following). 
+5. 
+
+### Notification
+1. System shall be able to provide a notification page to inform user when any comment added, liked or followed by another user.
+ 
+ 
+### Moderation
+9. System shall be able to allow defining different user privileges such as admin and editor.
+10. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
+11. System shall be able to let editors to add/edit/delete nutritional values, translations.
+
+### Recomendations
+1. System shall have a recommendation system for users to discover new recipes and menus.
+
+
+
 ## Non-Functional Requirements
+-- mini introduction before membership
 29. System shall be opensource to anyone.
 30. System shall have a user-friendly interface.
 31. System shall have a back-up system for data which collected.
