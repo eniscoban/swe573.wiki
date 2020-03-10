@@ -37,7 +37,7 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 5. System shall be able to list popular recipes if no results found with a "No result found!" warning. 
 
 
-###Recipes
+### Recipes
 1. Recipes should have an owner (user).
 2. Menu name and provider name should be listed if recipe is posted in a provider page.
 3. Recipes should have a name which will be added by user.
