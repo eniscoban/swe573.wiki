@@ -89,7 +89,7 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 10. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
 11. System shall be able to let editors to add/edit/delete nutritional values, translations.
 
-### Recomendations
+### Recommendations
 1. System shall have a recommendation system for users to discover new recipes and menus.
 
 
