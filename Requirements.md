@@ -73,6 +73,16 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 4. Food providers shall be able to add menus to their calendars.
 5. Food providers shall be able to add gps location data and contact information to their pages.
 
+### Posting
+1. Users shall be able to select provider if they have any.
+2. Recipes shall be linked a menu if user have any provider page.
+3. Recipes must have at least 1 ingredient.
+4. Recipes may have description or cooking details.
+5. Users may add tag to recipes.
+6. System should recommend tags by the help of wikidata.
+7. Every tag must be linked to wikidata by wikidata ID.
+
+
 ### Settings
 1. Users should be able to edit their profile names, passwords, avatars.
 2. Users should display blocked users.
