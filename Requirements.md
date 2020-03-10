@@ -67,31 +67,30 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 10. Users shall be able define food preferences such as allergies, dietary restrictions.
 
 ### Food Providers
-23. Food providers shall be able to create recipes and add them to menus.
-25. Food providers shall be able to add tags to their recipes and menus.
-26. Food providers shall have a calendar to show their menus.
-27. Food providers shall be able to add menus to their calendars.
-28. Food providers shall be able to add gps location data and contact information to their pages.
+1. Food providers shall be able to create recipes and add them to menus.
+2. Food providers shall be able to add tags to their recipes and menus.
+3. Food providers shall have a calendar to show their menus.
+4. Food providers shall be able to add menus to their calendars.
+5. Food providers shall be able to add gps location data and contact information to their pages.
 
 ### Settings
 1. Users should be able to edit their profile names, passwords, avatars.
 2. Users should display blocked users.
 3. Users should close their accounts.
 4. Users should be set their account into private account which can be seen by only friends (mutual following). 
-5. 
+5. User should be able to hide their gender and birthday information.
 
 ### Notification
 1. System shall be able to provide a notification page to inform user when any comment added, liked or followed by another user.
- 
- 
+  
 ### Moderation
-9. System shall be able to allow defining different user privileges such as admin and editor.
-10. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
-11. System shall be able to let editors to add/edit/delete nutritional values, translations.
+1. System shall be able to allow defining different user privileges such as admin and editor.
+2. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
+3. System shall be able to let editors to add/edit/delete nutritional values, translations.
 
 ### Recommendations
 1. System shall have a recommendation system for users to discover new recipes and menus.
-
+2. Recommendations should offer most popular recipes and users. Near providers may be recommended.  
 
 
 ## Non-Functional Requirements
