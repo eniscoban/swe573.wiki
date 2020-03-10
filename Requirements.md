@@ -91,8 +91,12 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 5. User should be able to hide their gender and birthday information.
 
 ### Notification
-1. System shall be able to provide a notification page to inform user when any comment added, liked or followed by another user.
-  
+1. System shall be able to show a notification to inform user when any comment added.
+2. System shall be able to show a notification to inform user when any like.
+3. System shall be able to show a notification to inform user when any follows.
+4. System shall be able to show a notification to inform user when any provider rate.
+5. System shall be able to show a notification to inform user when any provider review.
+
 ### Moderation
 1. System shall be able to allow defining different user privileges such as admin and editor.
 2. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
