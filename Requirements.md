@@ -12,8 +12,8 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 * **Recipe**: It includes a name and ingredients and nutritional values. It can be published by any user.
 * **Menu**: It includes one or many recipes. It can be published by only food providers.
 * **Tag**: It includes just a name and relationship with wikidata titles. Users can add tags to recipes by searching wikidata titles via wikidata API. 
-* **Ingredient **: It includes any kind of foods or substances to prepare a particular dish.
-* **Nutrient **: A nutrient is a substance used by an organism to survive, grow, and reproduce.
+* **Ingredient**: It includes any kind of foods or substances to prepare a particular dish.
+* **Nutrient**: A nutrient is a substance used by an organism to survive, grow, and reproduce.
 * **Nutritional value**: It refers to contents of food and the impact of constituents on body. It relates to carbohydrates, fats, proteins, minerals, additives, enzymes, vitamins, sugar intake, cholesterol, fat and salt intake. System checks nutritional values via USDA API.
 * **USDA**: United States Department of Agriculture
 
