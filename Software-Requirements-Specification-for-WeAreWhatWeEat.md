@@ -5,7 +5,6 @@ The purpose of this document is to build an nutritional assistant in which users
 This project is a prototype for a social recipe sharing network and has been implemented under the guidance of college professors. This project aims to be useful for the people who care what they eat and food providers who care what they serve.
 ## Project Scope
 The purpose of this community tool is to increase awareness about healthy nutrition, gather people who has common interests and concerns, create a reachable database for healthy food and become a promotion center for food providers by providing them a platform which menus can be shared. 
-
 ## Definitions and Acronyms
 * **User**: All members are defined as user. It includes name, email address, password, gender, age and a limited text description data.
 * **Food Provider**: It is a feature that any user can use/activate. Users who want to provide food can create a provider page. Food Providers can create menu and release an address which users can reach and consume specified menu. 
@@ -19,13 +18,23 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 
 
 # Overall Description
+
 ## Product Perspective
 WeAreWhatWeEat is a web based application that lets users reflect their food habits and nutrition details to each other. By the help of this application users can create an archive for themselves also discover new recipes and restaurants for their taste. Furthermore, WeAreWhatWeEat aims to be an awareness tool for people who needs to know better about what they consume. 
-## User Needs
+
+## Product Features
+WeAreWhatWeEat is designed to increase awareness about food we consume but at the same time it kind of a social network that lets users to interact with others by commenting and liking. Herewith, users can create recipes, share them with other users, leave and get comments, follow the users that they like. Moreover, one of the main feature of the system is Food Provider Pages. Any user can create provider pages. Thus, they can promote their menus, add a physical address for people who are interested in. 
+
+## User Classes and Characteristics
+There are mainly 2 types of users. Ordinary users who can create recipes and food provider pages and moderators who has right to delete spam posts and malicious users to keep system clean. There are conditions to become a moderator such as being a member since 6 months and create at least 20 recipes. A moderator can give this feature any user who makes these requirements. 
+
 ## Assumptions and Dependencies
+1. There are no dependencies regarding the operating system. Application can be use with any operating system with a browser and internet connection.
+2. It is assumed that users have enough knowledge about how to use a web site and what profile, following, like, block means.
+3. It is assumed that users read and write in English.
+4. It is assumed that users have an active email address to complete their membership.
 
-
-
+# System Features and Requirements
 ## Functional Requirements:
 
 
