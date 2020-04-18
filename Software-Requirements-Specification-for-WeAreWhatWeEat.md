@@ -1,4 +1,4 @@
-# We Are What We Eat
+# Introduction
 ## Purpose
 The purpose of this document is to build an nutritional assistant in which users can share and reach information about recipes.
 ## Intended Audience
@@ -6,7 +6,7 @@ This project is a prototype for a social recipe sharing network and has been imp
 ## Project Scope
 The purpose of this community tool is to increase awareness about healthy nutrition, gather people who has common interests and concerns, create a reachable database for healthy food and become a promotion center for food providers by providing them a platform which menus can be shared. 
 
-## Product Perspective
+## Definitions and Acronyms
 * **User**: All members are defined as user. It includes name, email address, password, gender, age and a limited text description data.
 * **Food Provider**: It is a feature that any user can use/activate. Users who want to provide food can create a provider page. Food Providers can create menu and release an address which users can reach and consume specified menu. 
 * **Recipe**: It includes a name and ingredients and nutritional values. It can be published by any user.
@@ -16,6 +16,15 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 * **Nutrient**: A nutrient is a substance used by an organism to survive, grow, and reproduce.
 * **Nutritional value**: It refers to contents of food and the impact of constituents on body. It relates to carbohydrates, fats, proteins, minerals, additives, enzymes, vitamins, sugar intake, cholesterol, fat and salt intake. System checks nutritional values via USDA API.
 * **USDA**: United States Department of Agriculture
+
+
+# Overall Description
+## Product Perspective
+WeAreWhatWeEat is a web based application that lets users reflect their food habits and nutrition details to each other. By the help of this application users can create an archive for themselves also discover new recipes and restaurants for their taste. Furthermore, WeAreWhatWeEat aims to be an awareness tool for people who needs to know better about what they consume. 
+## User Needs
+## Assumptions and Dependencies
+
+
 
 ## Functional Requirements:
 
