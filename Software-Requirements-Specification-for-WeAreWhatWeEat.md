@@ -42,19 +42,24 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 1. System shall be able to allow new users to signup and existing users to login.
 2. A unique email address should be mandatory for signing up.
 3. Minimum 8-character password should be mandatory for signing up.
-4. System shall be able to have a module to reset forgotten passwords.
-5. System should send an email to new users when successfull signing up comes true.
+4. System shall be able to send a verification email to new users to activate their accounts.
+5. System shall be able to have a module to reset forgotten passwords.
+6. System should send an email to new users when successful signing up comes true.
+7. System shall be able to let users to change their all information such as name, email address, password, profile photo.
+8. System shall let users to delete their membership permanently.
 
-### Home Page
+### Feed
 1. System shall provide a personal feed page as home.
 2. Home page consists of followed user's recipes, followed food provider's menus.
 3. System should display 10 posts per pages.
 4. Next posts should be loaded automatically when user scrolls to the end of the page. 
+5. System shall add some new recipes and recommended users to vary the feed.
+6. For new users who don't follow any user yet, system should display most popular recipes of recent days.
 
-### Search Page
+### Search
 1. System shall be able to provide a detailed search page to find recipes, menus, food providers and users.
 2. An auto-suggestion should be provided when user types the text they will search.
-3. Search results should be reciept titles, food provider names, user names.
+3. Search results should be recipe titles, food provider names, user names.
 4. Search results should be limited to max 20 to response fast.
 5. System shall be able to list popular recipes if no results found with a "No result found!" warning. 
 
@@ -73,7 +78,7 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 11. Recipes should have added time.
 12. Users should be able to add comments to recipes.
 13. System shall be able to allow users to use smileys in their posts.
-14. System shall be able to alert user when any allergie or restriction detected.
+14. System shall be able to alert user when any allergies or restriction detected.
 15. Recipes should be edited by owners.
 
 ### Users
@@ -85,20 +90,22 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 6. Users shall be able rate food provider pages with 0/5 stars.
 7. Users shall be able to like recipes and menus.
 8. Users shall be able to comment recipes and menus.
-9. Users shall be able to add review to food provider profiles.
-10. Users shall be able define food preferences such as allergies, dietary restrictions.
+9. Users shall be able define food preferences such as allergies, dietary restrictions.
 
 ### Food Providers
-1. Food providers shall be able to create recipes and add them to menus.
-2. Food providers shall be able to add tags to their recipes and menus.
-3. Food providers shall have a calendar to show their menus.
-4. Food providers shall be able to add menus to their calendars.
-5. Food providers shall be able to add gps location data and contact information to their pages.
+1. Food Providers pages can be created by any users.
+2. Food Providers should have a name and profile photo.
+3. Food providers shall be able to create recipes and add them to menus.
+4. Food providers shall be able to add tags to their recipes and menus.
+5. Food providers shall have a calendar to show their menus.
+6. Food providers shall be able to add menus to their calendars.
+7. Food providers shall be able to add gps location data and contact information to their pages.
 
 ### Posting
-1. Users shall be able to select provider if they have any.
+1. Users shall be able to select provider if they have any while creating a recipe.
 2. Recipes shall be linked a menu if user have any provider page.
 3. Recipes must have at least 1 ingredient.
+4. Nutritional values of ingredients should be provided automatically by USDA API.
 4. Recipes may have description or cooking details.
 5. Users may add tag to recipes.
 6. System should recommend tags by the help of wikidata.
@@ -117,24 +124,41 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 2. System shall be able to show a notification to inform user when any like.
 3. System shall be able to show a notification to inform user when any follows.
 4. System shall be able to show a notification to inform user when any provider rate.
-5. System shall be able to show a notification to inform user when any provider review.
+5. System shall be able to show a notification to inform user when a moderator remove their recipes.
 
 ### Moderation
-1. System shall be able to allow defining different user privileges such as admin and editor.
-2. System shall be able to let admin to punish/block users, delete irrelevant content, add/edit/delete nutritional values, translations.
+1. System shall be able to allow defining moderator user who can remove irreverent recipes and block malicious users.
+2. System shall be able to let moderators to block users, delete irrelevant content, add/edit/delete nutritional values.
 3. System shall be able to let editors to add/edit/delete nutritional values, translations.
+4. To becoming a moderator, users obtain certain requirements: 6-month membership and at least 20 posted recipe.
+5. System shall be able to let moderators to authorize other users to become a moderator if they have sufficient competence. 
 
 ### Recommendations
 1. System shall have a recommendation system for users to discover new recipes and menus.
 2. Recommendations should offer most popular recipes and users. Near providers may be recommended.  
 
+## Interface Requirements
+### User Interfaces
+1. System shall have a user-friendly interface.
+2. System shall be able to provide both English and Turkish language support.
+### Hardware Interfaces
+1. Server hard disc capacity should be enough to serve 100k users.
+2. A duplicate server for real-time backups shall be configured.
+### Software Interfaces
+1. System shall be opensource to anyone.
+2. System shall be able to communicate third party partners especially wikidata and USDA via appropriate protocols.
+3. System should have an optimization system for images.
+4. All website output and design such as Html and css should be appropriate to W3C standards.
 
 ## Non-Functional Requirements
--- mini introduction before membership
-29. System shall be opensource to anyone.
-30. System shall have a user-friendly interface.
-31. System shall have a back-up system for data which collected.
-32. System should have a architecture which allows to scale when user number increases. 
-33. System shall be secure about user information data. Data must be encrypted and transferred via HTTPS.
-34. System shall let users to delete their recipes and profiles permanently.
-35. System shall be able to provide both English and Turkish language support.
+
+### Performance Requirements
+1. System should have a architecture which allows to scale when user number increases. 
+2. Application page's response should be under 3 seconds.
+
+### Security Requirements
+1. System shall have a back-up system for data which collected.
+2. System shall be secure about user information data. Data must be encrypted and transferred via HTTPS.
+3. System should check sessions if they are active for 1 hours. Otherwise, relogin should be necessary. 
+
+
