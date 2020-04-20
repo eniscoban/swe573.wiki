@@ -1,1 +1,1 @@
-![](https://www.resimag.com/p1/b8402e032a7.png)
+![](https://www.resimag.com/p1/3be39552af7.png)
