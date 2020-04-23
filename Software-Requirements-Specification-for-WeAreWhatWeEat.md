@@ -1,11 +1,11 @@
-# Introduction
-## Purpose
+# 1 Introduction
+## 1.1 Purpose
 The purpose of this document is to build an nutritional assistant in which users can share and reach information about recipes.
-## Intended Audience
+## 1.2 Intended Audience
 This project is a prototype for a social recipe sharing network and has been implemented under the guidance of college professors. This project aims to be useful for the people who care what they eat and food providers who care what they serve.
-## Project Scope
+## 1.3 Project Scope
 The purpose of this community tool is to increase awareness about healthy nutrition, gather people who has common interests and concerns, create a reachable database for healthy food and become a promotion center for food providers by providing them a platform which menus can be shared. 
-## Definitions and Acronyms
+## 1.4 Definitions and Acronyms
 * **User**: All members are defined as user. It includes name, email address, password, gender, age and a limited text description data.
 * **Food Provider**: It is a feature that any user can use/activate. Users who want to provide food can create a provider page. Food Providers can create menu and release an address which users can reach and consume specified menu. 
 * **Recipe**: It includes a name and ingredients and nutritional values. It can be published by any user.
@@ -17,7 +17,7 @@ The purpose of this community tool is to increase awareness about healthy nutrit
 * **USDA**: United States Department of Agriculture
 
 
-# Overall Description
+# 2. Overall Description
 
 ## Product Perspective
 WeAreWhatWeEat is a web based application that lets users reflect their food habits and nutrition details to each other. By the help of this application users can create an archive for themselves also discover new recipes and restaurants for their taste. Furthermore, WeAreWhatWeEat aims to be an awareness tool for people who needs to know better about what they consume. 
