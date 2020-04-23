@@ -38,15 +38,21 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 ## 3.1 Functional Requirements:
 
 
-### 3.1.1 Membership
-**3.1.1.1.** System shall be able to allow new users to signup and existing users to login.<br/>
-**3.1.1.2.** A unique email address should be mandatory for signing up.<br/>
-**3.1.1.3.** Minimum 8-character password should be mandatory for signing up.<br/>
+### 3.1.1 Membership and Accounts
+**3.1.1.1.** A user shall be able to signup with by providing a valid email address and password and name.<br/>
+* Email addresses must be unique while registering, only one membership per email address is allowed.
+* Minimum 8-character password should be mandatory for signing up.
+**3.1.1.2.** System shall be able to create a unique username by using user's email address. I.e. for eniscoban@gmail.com username may be eniscoban or if there is existing user; username may be eniscoban52.<br/>
+**3.1.1.3.** A member user shall be able to login with confirmed email address and password.<br/>
 **3.1.1.4.** System shall be able to send a verification email to new users to activate their accounts.<br/>
 **3.1.1.5.** System shall be able to have a module to reset forgotten passwords.<br/>
 **3.1.1.6.** System should send an email to new users when successful signing up comes true.<br/>
-**3.1.1.7.** System shall be able to let users to change their all information such as name, email address, password, profile photo.<br/>
-**3.1.1.8.** System shall let users to delete their membership permanently.
+**3.1.1.7.** Users shall be able to add/change their profile photos.<br/>
+**3.1.1.8.** Users shall be able to modify their name, email address, password and also username.<br/>
+* As the usernames have to be unique; there must be a validation when user wants to change it.
+* As the email addresses are valid, a confirmation email should be sent to new email address when user wants to change email address.
+**3.1.1.9.** System shall let users to delete their membership permanently.<br/>
+**3.1.1.10.** System shall be able to provide a personal profile page (url) to members.
 
 ### 3.1.2 Feed
 **3.1.2.1.** System shall provide a personal feed page as home.<br/>
@@ -79,11 +85,11 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 **3.1.4.12.** Users should be able to add comments to recipes.<br/>
 **3.1.4.13.** System shall be able to allow users to use smileys in their posts.<br/>
 **3.1.4.14.** System shall be able to alert user when any allergies or restriction detected.<br/>
-**3.1.4.15.** Recipes should be edited by owners.
 
-### 3.1.5 Users
-**3.1.5.1.** System shall be able to provide a personal profile page (url) to users.<br/>
-**3.1.5.2.** Users shall be able to publish their own recipes.<br/>
+
+### 3.1.5 Users and Their Functions
+**3.1.5.1.** Users shall be able to publish their own recipes.<br/>
+**3.1.5.2.** Users shall be able to edit their recipes.
 **3.1.5.3.** Users shall be able to add tags to their recipes while publishing.<br/>
 **3.1.5.4.** Users shall be able to create new food provider page.<br/>
 **3.1.5.5.** Users shall be able to follow both other users and food provider pages.<br/>
@@ -163,5 +169,3 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 **3.3.2.1.** System shall have a back-up system for data which collected.<br/>
 **3.3.2.2.** System shall be secure about user information data. Data must be encrypted and transferred via HTTPS.<br/>
 **3.3.2.3.** System should check sessions if they are active for 1 hours. Otherwise, relogin should be necessary. 
-
-
