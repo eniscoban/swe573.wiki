@@ -149,7 +149,7 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 
 ### 3.2.3 Software Interfaces
 **3.2.3.1.** System shall be opensource to anyone.<br/>
-**3.2.3.2.** System shall be able to communicate third party partners especially wikidata and USDA via appropriate protocols.
+**3.2.3.2.** System shall be able to communicate third party partners especially wikidata and USDA via appropriate protocols.<br/>
 **3.2.3.3.** System should have an optimization system for images.<br/>
 **3.2.3.4.** All website output and design such as Html and css should be appropriate to W3C standards.
 
