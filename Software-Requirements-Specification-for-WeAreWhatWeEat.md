@@ -29,8 +29,8 @@ WeAreWhatWeEat is designed to increase awareness about food we consume but at th
 There are mainly 2 types of users. Ordinary users who can create recipes and food provider pages and moderators who has right to delete spam posts and malicious users to keep system clean. There are conditions to become a moderator such as being a member since 6 months and create at least 20 recipes. A moderator can give this feature any user who makes these requirements. 
 
 ## 2.4. Assumptions and Dependencies
-  2.4.1. There are no dependencies regarding the operating system. Application can be use with any operating system with a browser and internet connection.
-  2.4.2. It is assumed that users have enough knowledge about how to use a web site and what profile, following, like, block means.
+2.4.1. There are no dependencies regarding the operating system. Application can be use with any operating system with a browser and internet connection.</br>
+2.4.2. It is assumed that users have enough knowledge about how to use a web site and what profile, following, like, block means.
   2.4.3. It is assumed that users read and write in English.
   2.4.4. It is assumed that users have an active email address to complete their membership.
 
