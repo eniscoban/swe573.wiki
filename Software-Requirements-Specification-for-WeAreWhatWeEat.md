@@ -40,17 +40,17 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 
 ### 3.1.1 Membership and Accounts
 **3.1.1.1.** A user shall be able to signup with by providing a valid email address and password and name.<br/>
-* Email addresses must be unique while registering, only one membership per email address is allowed.
-* Minimum 8-character password should be mandatory for signing up.
-**3.1.1.2.** System shall be able to create a unique username by using user's email address. I.e. for eniscoban@gmail.com username may be eniscoban or if there is existing user; username may be eniscoban52.<br/>
+**-** Email addresses must be unique while registering, only one membership per email address is allowed.<br/>
+**-** Minimum 8-character password should be mandatory for signing up.<br/>
+**3.1.1.2.** System shall be able to create a unique username by using user's email address. I.e. for e.ufuk[at]gmail.com username may be eufuk or if there is existing user; username may be eufuk52.<br/>
 **3.1.1.3.** A member user shall be able to login with confirmed email address and password.<br/>
 **3.1.1.4.** System shall be able to send a verification email to new users to activate their accounts.<br/>
 **3.1.1.5.** System shall be able to have a module to reset forgotten passwords.<br/>
 **3.1.1.6.** System should send an email to new users when successful signing up comes true.<br/>
 **3.1.1.7.** Users shall be able to add/change their profile photos.<br/>
 **3.1.1.8.** Users shall be able to modify their name, email address, password and also username.<br/>
-* As the usernames have to be unique; there must be a validation when user wants to change it.
-* As the email addresses are valid, a confirmation email should be sent to new email address when user wants to change email address.
+**-** As the usernames have to be unique; there must be a validation when user wants to change it.<br/>
+**-** As the email addresses are valid, a confirmation email should be sent to new email address when user wants to change email address.<br/>
 **3.1.1.9.** System shall let users to delete their membership permanently.<br/>
 **3.1.1.10.** System shall be able to provide a personal profile page (url) to members.
 
