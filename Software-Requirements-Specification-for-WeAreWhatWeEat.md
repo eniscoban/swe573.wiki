@@ -71,20 +71,11 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 
 
 ### 3.1.4 Recipes
-**3.1.4.1.** Recipes should have an owner (user).<br/>
-**3.1.4.2.** Menu name and provider name should be listed if recipe is posted in a provider page.<br/>
-**3.1.4.3.** Recipes should have a name which will be added by user.<br/>
-**3.1.4.4.** Recipes should have description about how to cook which will be added by user.<br/>
-**3.1.4.5.** Recipes should have ingredients which will be added by user.<br/>
-**3.1.4.6.** Recipes may have tags which will be added by user.<br/>
-**3.1.4.7.** System shall be able to display nutrients for each ingredients.<br/>
-**3.1.4.8.** System shall be able to display total calories.<br/>
-**3.1.4.9.** Recipes should have like module with a total liked count.<br/>
-**3.1.4.10.** Users should be listed if like count clicked.<br/>
-**3.1.4.11.** Recipes should have added time.<br/>
-**3.1.4.12.** Users should be able to add comments to recipes.<br/>
-**3.1.4.13.** System shall be able to allow users to use smileys in their posts.<br/>
-**3.1.4.14.** System shall be able to alert user when any allergies or restriction detected.<br/>
+**3.1.4.1.** Users shall be able to create recipes by providing a name, description for cooking details, ingredients and tags.<br/>
+**3.1.4.2.** According to ingredients which user added, system should reach related nutrients by the help of a third party partner such as USDA database. Nutrients for recipe should be saved to calculate nutrient values such as total calories.<br/>
+**3.1.4.3.** Users shall be able to add tags to their recipes if they want. As tags should be related with wikidata titles, system should recommend available title while typing.<br/>
+**3.1.4.4.** System shall be able to allow users to use smileys in their recipes.<br/>
+**3.1.4.5.** System shall be able to alert user when any allergies or restriction detected.<br/>
 
 
 ### 3.1.5 Users and Their Functions
