@@ -49,119 +49,119 @@ There are mainly 2 types of users. Ordinary users who can create recipes and foo
 **3.1.1.8.** System shall let users to delete their membership permanently.
 
 ### 3.1.2 Feed
-3.1.2.1 System shall provide a personal feed page as home.
-3.1.2.2 Home page consists of followed user's recipes, followed food provider's menus.
-3.1.2.3 System should display 10 posts per pages.
-3.1.2.4 Next posts should be loaded automatically when user scrolls to the end of the page. 
-3.1.2.5 System shall add some new recipes and recommended users to vary the feed.
-3.1.2.6 For new users who don't follow any user yet, system should display most popular recipes of recent days.
+**3.1.2.1.** System shall provide a personal feed page as home.<br/>
+**3.1.2.2.** Home page consists of followed user's recipes, followed food provider's menus.<br/>
+**3.1.2.3.** System should display 10 posts per pages.<br/>
+**3.1.2.4.** Next posts should be loaded automatically when user scrolls to the end of the page. <br/>
+**3.1.2.5.** System shall add some new recipes and recommended users to vary the feed.<br/>
+**3.1.2.6.** For new users who don't follow any user yet, system should display most popular recipes of recent days.
 
 ### 3.1.3 Search
-3.1.3.1 System shall be able to provide a detailed search page to find recipes, menus, food providers and users.
-3.1.3.2 An auto-suggestion should be provided when user types the text they will search.
-3.1.3.3 Search results should be recipe titles, food provider names, user names.
-3.1.3.4 Search results should be limited to max 20 to response fast.
-3.1.3.5 System shall be able to list popular recipes if no results found with a "No result found!" warning. 
+**3.1.3.1.** System shall be able to provide a detailed search page to find recipes, menus, food providers and users.<br/>
+**3.1.3.2.** An auto-suggestion should be provided when user types the text they will search.<br/>
+**3.1.3.3.** Search results should be recipe titles, food provider names, user names.<br/>
+**3.1.3.4.** Search results should be limited to max 20 to response fast.<br/>
+**3.1.3.5.** System shall be able to list popular recipes if no results found with a "No result found!" warning. 
 
 
 ### 3.1.4 Recipes
-3.1.4.1 Recipes should have an owner (user).
-3.1.4.2 Menu name and provider name should be listed if recipe is posted in a provider page.
-3.1.4.3 Recipes should have a name which will be added by user.
-3.1.4.4 Recipes should have description about how to cook which will be added by user.
-3.1.4.5 Recipes should have ingredients which will be added by user.
-3.1.4.6 Recipes may have tags which will be added by user.
-3.1.4.7 System shall be able to display nutrients for each ingredients.
-3.1.4.8 System shall be able to display total calories.
-3.1.4.9 Recipes should have like module with a total liked count.
-3.1.4.10 Users should be listed if like count clicked.
-3.1.4.11 Recipes should have added time.
-3.1.4.12 Users should be able to add comments to recipes.
-3.1.4.13 System shall be able to allow users to use smileys in their posts.
-3.1.4.14 System shall be able to alert user when any allergies or restriction detected.
-3.1.4.15 Recipes should be edited by owners.
+**3.1.4.1.** Recipes should have an owner (user).<br/>
+**3.1.4.2.** Menu name and provider name should be listed if recipe is posted in a provider page.<br/>
+**3.1.4.3.** Recipes should have a name which will be added by user.<br/>
+**3.1.4.4.** Recipes should have description about how to cook which will be added by user.<br/>
+**3.1.4.5.** Recipes should have ingredients which will be added by user.<br/>
+**3.1.4.6.** Recipes may have tags which will be added by user.<br/>
+**3.1.4.7.** System shall be able to display nutrients for each ingredients.<br/>
+**3.1.4.8.** System shall be able to display total calories.<br/>
+**3.1.4.9.** Recipes should have like module with a total liked count.<br/>
+**3.1.4.10.** Users should be listed if like count clicked.<br/>
+**3.1.4.11.** Recipes should have added time.<br/>
+**3.1.4.12.** Users should be able to add comments to recipes.<br/>
+**3.1.4.13.** System shall be able to allow users to use smileys in their posts.<br/>
+**3.1.4.14.** System shall be able to alert user when any allergies or restriction detected.<br/>
+**3.1.4.15.** Recipes should be edited by owners.
 
 ### 3.1.5 Users
-3.1.5.1 System shall be able to provide a personal profile page (url) to users.
-3.1.5.2 Users shall be able to publish their own recipes.
-3.1.5.3 Users shall be able to add tags to their recipes while publishing.
-3.1.5.4 Users shall be able to create new food provider page.
-3.1.5.5 Users shall be able to follow both other users and food provider pages.
-3.1.5.6 Users shall be able rate food provider pages with 0/5 stars.
-3.1.5.7 Users shall be able to like recipes and menus.
-3.1.5.8 Users shall be able to comment recipes and menus.
-3.1.5.9 Users shall be able define food preferences such as allergies, dietary restrictions.
+**3.1.5.1.** System shall be able to provide a personal profile page (url) to users.<br/>
+**3.1.5.2.** Users shall be able to publish their own recipes.<br/>
+**3.1.5.3.** Users shall be able to add tags to their recipes while publishing.<br/>
+**3.1.5.4.** Users shall be able to create new food provider page.<br/>
+**3.1.5.5.** Users shall be able to follow both other users and food provider pages.<br/>
+**3.1.5.6.** Users shall be able rate food provider pages with 0/5 stars.<br/>
+**3.1.5.7.** Users shall be able to like recipes and menus.<br/>
+**3.1.5.8.** Users shall be able to comment recipes and menus.<br/>
+**3.1.5.9.** Users shall be able define food preferences such as allergies, dietary restrictions.
 
 ### 3.1.6 Food Providers
-3.1.6.1 Food Providers pages can be created by any users.
-3.1.6.2 Food Providers should have a name and profile photo.
-3.1.6.3 Food providers shall be able to create recipes and add them to menus.
-3.1.6.4 Food providers shall be able to add tags to their recipes and menus.
-3.1.6.5 Food providers shall have a calendar to show their menus.
-3.1.6.6 Food providers shall be able to add menus to their calendars.
-3.1.6.7 Food providers shall be able to add gps location data and contact information to their pages.
+**3.1.6.1.** Food Providers pages can be created by any users.<br/>
+**3.1.6.2.** Food Providers should have a name and profile photo.<br/>
+**3.1.6.3.** Food providers shall be able to create recipes and add them to menus.<br/>
+**3.1.6.4.** Food providers shall be able to add tags to their recipes and menus.<br/>
+**3.1.6.5.** Food providers shall have a calendar to show their menus.<br/>
+**3.1.6.6.** Food providers shall be able to add menus to their calendars.<br/>
+**3.1.6.7.** Food providers shall be able to add gps location data and contact information to their pages.
 
 ### 3.1.7 Posting
-3.1.7.1 Users shall be able to select provider if they have any while creating a recipe.
-3.1.7.2 Recipes shall be linked a menu if user have any provider page.
-3.1.7.3 Recipes must have at least 1 ingredient.
-3.1.7.4 Nutritional values of ingredients should be provided automatically by USDA API.
-3.1.7.5 Recipes may have description or cooking details.
-3.1.7.6 Users may add tag to recipes.
-3.1.7.7 System should recommend tags by the help of wikidata.
-3.1.7.8 Every tag must be linked to wikidata by wikidata ID.
+**3.1.7.1.** Users shall be able to select provider if they have any while creating a recipe.<br/>
+**3.1.7.2.** Recipes shall be linked a menu if user have any provider page.<br/>
+**3.1.7.3.** Recipes must have at least 1 ingredient.<br/>
+**3.1.7.4.** Nutritional values of ingredients should be provided automatically by USDA API.<br/>
+**3.1.7.5.** Recipes may have description or cooking details.<br/>
+**3.1.7.6.** Users may add tag to recipes.<br/>
+**3.1.7.7.** System should recommend tags by the help of wikidata.<br/>
+**3.1.7.8.** Every tag must be linked to wikidata by wikidata ID.
 
 
 ### 3.1.8 Settings
-3.1.8.1 Users should be able to edit their profile names, passwords, avatars.
-3.1.8.2 Users should display blocked users.
-3.1.8.3 Users should close their accounts.
-3.1.8.4 Users should be set their account into private account which can be seen by only friends (mutual following). 
-3.1.8.5 User should be able to hide their gender and birthday information.
+**3.1.8.1.** Users should be able to edit their profile names, passwords, avatars.<br/>
+**3.1.8.2.** Users should display blocked users.<br/>
+**3.1.8.3.** Users should close their accounts.<br/>
+**3.1.8.4.** Users should be set their account into private account which can be seen by only friends (mutual following).<br/> 
+**3.1.8.5.** User should be able to hide their gender and birthday information.
 
 ### 3.1.9 Notification
-3.1.9.1 System shall be able to show a notification to inform user when any comment added.
-3.1.9.2 System shall be able to show a notification to inform user when any like.
-3.1.9.3 System shall be able to show a notification to inform user when any follows.
-3.1.9.4 System shall be able to show a notification to inform user when any provider rate.
-3.1.9.5 System shall be able to show a notification to inform user when a moderator remove their recipes.
+**3.1.9.1.** System shall be able to show a notification to inform user when any comment added.<br/>
+**3.1.9.2.** System shall be able to show a notification to inform user when any like.<br/>
+**3.1.9.3.** System shall be able to show a notification to inform user when any follows.<br/>
+**3.1.9.4.** System shall be able to show a notification to inform user when any provider rate.<br/>
+**3.1.9.5.** System shall be able to show a notification to inform user when a moderator remove their recipes.
 
 ### 3.1.10 Moderation
-3.1.10.1 System shall be able to allow defining moderator user who can remove irreverent recipes and block malicious users.
-3.1.10.2 System shall be able to let moderators to block users, delete irrelevant content, add/edit/delete nutritional values.
-3.1.10.3 System shall be able to let editors to add/edit/delete nutritional values, translations.
-3.1.10.4 To becoming a moderator, users obtain certain requirements: 6-month membership and at least 20 posted recipe.
-3.1.10.5 System shall be able to let moderators to authorize other users to become a moderator if they have sufficient competence. 
+**3.1.10.1.** System shall be able to allow defining moderator user who can remove irreverent recipes and block malicious users.<br/>
+**3.1.10.2.** System shall be able to let moderators to block users, delete irrelevant content, add/edit/delete nutritional values.<br/>
+**3.1.10.3.** System shall be able to let editors to add/edit/delete nutritional values, translations.<br/>
+**3.1.10.4.** To becoming a moderator, users obtain certain requirements: 6-month membership and at least 20 posted recipe.<br/>
+**3.1.10.5.** System shall be able to let moderators to authorize other users to become a moderator if they have sufficient competence. 
 
 ### 3.1.11 Recommendations
-3.1.11.1 System shall have a recommendation system for users to discover new recipes and menus.
-3.1.11.2 Recommendations should offer most popular recipes and users. Near providers may be recommended.  
+**3.1.11.1.** System shall have a recommendation system for users to discover new recipes and menus.<br/>
+**3.1.11.2.** Recommendations should offer most popular recipes and users. Near providers may be recommended.  
 
 ## 3.2 Interface Requirements
 
 ### 3.2.1 User Interfaces
-3.2.1.1 System shall have a user-friendly interface.
-3.2.2.2 System shall be able to provide both English and Turkish language support.
+**3.2.1.1.** System shall have a user-friendly interface.<br/>
+**3.2.2.2.** System shall be able to provide both English and Turkish language support.
 
 ### 3.2.2 Hardware Interfaces
-3.2.2.1 Server hard disc capacity should be enough to serve 100k users.
-3.2.2.2 A duplicate server for real-time backups shall be configured.
+**3.2.2.1.** Server hard disc capacity should be enough to serve 100k users.<br/>
+**3.2.2.2.** A duplicate server for real-time backups shall be configured.
 
 ### 3.2.3 Software Interfaces
-3.2.3.1 System shall be opensource to anyone.
-3.2.3.2 System shall be able to communicate third party partners especially wikidata and USDA via appropriate protocols.
-3.2.3.3 System should have an optimization system for images.
-3.2.3.4 All website output and design such as Html and css should be appropriate to W3C standards.
+**3.2.3.1.** System shall be opensource to anyone.<br/>
+**3.2.3.2.** System shall be able to communicate third party partners especially wikidata and USDA via appropriate protocols.
+**3.2.3.3.** System should have an optimization system for images.<br/>
+**3.2.3.4.** All website output and design such as Html and css should be appropriate to W3C standards.
 
 ## 3.3 Non-Functional Requirements
 
 ### 3.3.1 Performance Requirements
-3.3.1.1 System should have a architecture which allows to scale when user number increases. 
-3.3.1.2 Application page's response should be under 3 seconds.
+**3.3.1.1.** System should have a architecture which allows to scale when user number increases. <br/>
+**3.3.1.2.** Application page's response should be under 3 seconds.
 
 ### 3.3.2 Security Requirements
-3.3.2.1 System shall have a back-up system for data which collected.
-3.3.2.2 System shall be secure about user information data. Data must be encrypted and transferred via HTTPS.
-3.3.2.3 System should check sessions if they are active for 1 hours. Otherwise, relogin should be necessary. 
+**3.3.2.1.** System shall have a back-up system for data which collected.<br/>
+**3.3.2.2.** System shall be secure about user information data. Data must be encrypted and transferred via HTTPS.<br/>
+**3.3.2.3.** System should check sessions if they are active for 1 hours. Otherwise, relogin should be necessary. 
 
 
