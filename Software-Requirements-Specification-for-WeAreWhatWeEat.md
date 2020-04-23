@@ -29,24 +29,24 @@ WeAreWhatWeEat is designed to increase awareness about food we consume but at th
 There are mainly 2 types of users. Ordinary users who can create recipes and food provider pages and moderators who has right to delete spam posts and malicious users to keep system clean. There are conditions to become a moderator such as being a member since 6 months and create at least 20 recipes. A moderator can give this feature any user who makes these requirements. 
 
 ## 2.4. Assumptions and Dependencies
-**2.4.1** There are no dependencies regarding the operating system. Application can be use with any operating system with a browser and internet connection.<br/>
-**2.4.2** It is assumed that users have enough knowledge about how to use a web site and what profile, following, like, block means.<br/>
-**2.4.3** It is assumed that users read and write in English.<br/>
-**2.4.4** It is assumed that users have an active email address to complete their membership.
+**2.4.1.** There are no dependencies regarding the operating system. Application can be use with any operating system with a browser and internet connection.<br/>
+**2.4.2.** It is assumed that users have enough knowledge about how to use a web site and what profile, following, like, block means.<br/>
+**2.4.3.** It is assumed that users read and write in English.<br/>
+**2.4.4.** It is assumed that users have an active email address to complete their membership.
 
 # 3. System Features and Requirements
 ## 3.1 Functional Requirements:
 
 
 ### 3.1.1 Membership
-3.1.1.1 System shall be able to allow new users to signup and existing users to login.
-3.1.1.2 A unique email address should be mandatory for signing up.
-3.1.1.3 Minimum 8-character password should be mandatory for signing up.
-3.1.1.4 System shall be able to send a verification email to new users to activate their accounts.
-3.1.1.5 System shall be able to have a module to reset forgotten passwords.
-3.1.1.6 System should send an email to new users when successful signing up comes true.
-3.1.1.7 System shall be able to let users to change their all information such as name, email address, password, profile photo.
-3.1.1.8 System shall let users to delete their membership permanently.
+**3.1.1.1.** System shall be able to allow new users to signup and existing users to login.<br/>
+**3.1.1.2.** A unique email address should be mandatory for signing up.<br/>
+**3.1.1.3.** Minimum 8-character password should be mandatory for signing up.<br/>
+**3.1.1.4.** System shall be able to send a verification email to new users to activate their accounts.<br/>
+**3.1.1.5.** System shall be able to have a module to reset forgotten passwords.<br/>
+**3.1.1.6.** System should send an email to new users when successful signing up comes true.<br/>
+**3.1.1.7.** System shall be able to let users to change their all information such as name, email address, password, profile photo.<br/>
+**3.1.1.8.** System shall let users to delete their membership permanently.
 
 ### 3.1.2 Feed
 3.1.2.1 System shall provide a personal feed page as home.
