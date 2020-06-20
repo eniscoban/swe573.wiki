@@ -9,16 +9,9 @@ According to requirements, I organized all issue [labels](https://github.com/eni
 
 ***
 
+Requirement document prepared according to [IEEE](https://standards.ieee.org/standard/830-1998.html) standards and reviewing the related [recommendations](http://www.math.uaa.alaska.edu/~afkjm/cs401/IEEE830.pdf). 
 
-
-
-
-
-
-
-
-As an initial step, the repo is created, issue labels are arranged, wikidata.org api is checked and wiki page created.
-
+Deployed version of project can be found the domain [wwwe.codes](https://www.wwwe.codes).
 
 ***
 
