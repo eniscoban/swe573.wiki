@@ -5,6 +5,12 @@ WWWE aims to provide a thematic social network for people who cares what they ea
 
 As method of designing, we had interviews with the stakeholders to determine requirements. All requirements that documented can be found [here](https://github.com/eniscoban/swe573/wiki/Software-Requirements-Specification-for-WeAreWhatWeEat).     
 
+According to requirements, I organized all issue [labels](https://github.com/eniscoban/swe573/labels)and [milestones](https://github.com/eniscoban/swe573/milestones). Almost every step noted as an issue to stay observable. You can check them [here](https://github.com/eniscoban/swe573/issues)
+
+***
+
+
+
 
 
 
