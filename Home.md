@@ -15,3 +15,6 @@ Deployed version of project can be found the domain [wwwe.codes](https://www.www
 
 ***
 
+This course, SWE573, is given by Dr. Suzan Üsküdarlı at Boğaziçi University Computer Engineering Department.
+
+
